@@ -30,8 +30,8 @@
     },
     {
       "name": "openai-domains",
-      "sha256": "e8dd5d7123dfd39b9b54d35f2ed52d6a03538bbb0db89d6e9bfec1e2df66a36c",
-      "unique_items_added": 19
+      "sha256": "d1011e139c24a928648d8137d5977563efdf3b8f018096d16f08d7d4ccfd1714",
+      "unique_items_added": 20
     },
     {
       "name": "anthropic-domains",
@@ -41,7 +41,7 @@
   ],
   "include_counts": {
     "domain": 17,
-    "domain_suffix": 81494,
+    "domain_suffix": 81495,
     "domain_keyword": 0,
     "domain_regex": 1,
     "ip_cidr": 25282
@@ -53,6 +53,6 @@
     "domain_regex": 0,
     "ip_cidr": 0
   },
-  "output_sha256": "d2e7dd1715447449a8acc22520b6f1ec2055432efab356c1eecae51a01e0624e",
-  "output_size_bytes": 587416
+  "output_sha256": "63b36f88b4b00fd1709563405f6755619c6d4185ddf7bdef8c6bf4d1fa737ef4",
+  "output_size_bytes": 587379
 }
