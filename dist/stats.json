@@ -15,8 +15,8 @@
     },
     {
       "name": "telegram-domains",
-      "sha256": "0966b150d07ea2f5025904e0e87eda11a3c11dad31c9c6bbece7443c5aaf9b94",
-      "unique_items_added": 8
+      "sha256": "6ec4f1c3ff2e22414515f7e953d4363ab5e75861856e92cf45a7e2dcd755903a",
+      "unique_items_added": 9
     },
     {
       "name": "telegram-ips",
@@ -41,7 +41,7 @@
   ],
   "include_counts": {
     "domain": 17,
-    "domain_suffix": 81495,
+    "domain_suffix": 81496,
     "domain_keyword": 0,
     "domain_regex": 1,
     "ip_cidr": 25282
@@ -53,6 +53,6 @@
     "domain_regex": 0,
     "ip_cidr": 0
   },
-  "output_sha256": "63b36f88b4b00fd1709563405f6755619c6d4185ddf7bdef8c6bf4d1fa737ef4",
-  "output_size_bytes": 587379
+  "output_sha256": "efd65e39d0a6a6999dadde65e499a5d4a84abe8b5d7b743ce6707afd564cc89f",
+  "output_size_bytes": 587493
 }
