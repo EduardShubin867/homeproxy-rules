@@ -5,13 +5,13 @@
   "sources": [
     {
       "name": "refilter-domains",
-      "sha256": "15ee8fcae533b5311b64cd250876d9f6d5037f2a96225020ca9dae58376886ab",
-      "unique_items_added": 81460
+      "sha256": "2d76406dc32c97c1fa6c702f08b0076de6d057377fc0f4d399d073927adcd1c3",
+      "unique_items_added": 81393
     },
     {
       "name": "refilter-ips",
-      "sha256": "21a475b47cac26a15e00e488ade7102086b858128eda6034f7d7da8df6e230e5",
-      "unique_items_added": 25277
+      "sha256": "2b1e7904418eaaa9bfa0de6aa3d9239bde65f2ce8e8840f3fa6cec623d6da26a",
+      "unique_items_added": 25241
     },
     {
       "name": "telegram-domains",
@@ -36,15 +36,15 @@
     {
       "name": "anthropic-domains",
       "sha256": "0d46edd90f2eed3e33734fbb2b4ec873f6e7829b484f55368e3f9141263254b7",
-      "unique_items_added": 18
+      "unique_items_added": 20
     }
   ],
   "include_counts": {
     "domain": 17,
-    "domain_suffix": 81496,
+    "domain_suffix": 81431,
     "domain_keyword": 0,
     "domain_regex": 1,
-    "ip_cidr": 25282
+    "ip_cidr": 25246
   },
   "exclude_counts": {
     "domain": 0,
@@ -53,6 +53,6 @@
     "domain_regex": 0,
     "ip_cidr": 0
   },
-  "output_sha256": "efd65e39d0a6a6999dadde65e499a5d4a84abe8b5d7b743ce6707afd564cc89f",
-  "output_size_bytes": 587493
+  "output_sha256": "c6a856eb481ef68be41cfa74de3d6fbead2afe7ede7f29daba2ef67646b93673",
+  "output_size_bytes": 586625
 }
